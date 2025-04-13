@@ -40,3 +40,6 @@ allow_anonymous true
 
 3. start the stack: `docker-compose up -d`
 4. Don't forget to add the mosquitto-line to your wavelog-config: `$config['mqtt_server']='localhost';`
+
+## Important:
+You'll need a Wavelog-Version with MQTT (not before 2.0.4!). If you like to test. grab the [PR](https://github.com/wavelog/wavelog/pull/1869)
