@@ -1,3 +1,5 @@
+# Setup with Docker
+
 to run it with docker, create a docker-compose.yaml with the following content:
 
 ```
